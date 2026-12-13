@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local data / secrets
+sitepulse-local.json
+*.local.json
+.env
+.env.*
+
+# Build artifacts
+*.zip
+.aws-sam/
+
+# Internal-only material (not part of the public repo)
+launch/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free SSL &amp; Domain Expiry Checker — ExpiryElf</title>
+<meta name="description" content="Check when any site's SSL certificate and domain registration expire, and whether it's up right now. Free, no signup, no email required.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Expiry<span>Elf</span></a>
+  <nav><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="index.html#start">Start free</a></nav>
+</header>
+
+<section class="hero">
+  <h1>When does your SSL certificate — and your domain — expire?</h1>
+  <p>Enter any public website. We read the certificate its server actually presents and ask the registry (via RDAP) when the domain registration runs out. Free, no account, no email.</p>
+
+  <form class="signup" id="check-form">
+    <strong>SSL &amp; domain expiry checker</strong>
+    <label for="check-url">Website URL</label>
+    <input type="text" id="check-url" required placeholder="your-site.com" autocomplete="off" inputmode="url">
+    <button type="submit" id="check-btn">Check expiry</button>
+    <div class="msg" id="check-msg" role="status"></div>
+    <div id="check-result"></div>
+  </form>
+</section>
+
+<h2 class="section">Why two dates?</h2>
+<p class="sub">They lapse independently, and both take your site down.</p>
+<section class="features">
+  <div class="feature"><h3>SSL certificate expiry</h3><p>When the certificate expires, every visitor gets a full-page browser warning. Certificates last months at most and usually auto-renew — until the day auto-renewal quietly breaks.</p></div>
+  <div class="feature"><h3>Domain registration expiry</h3><p>When the domain lapses, the name stops resolving everywhere: website, email, everything. Registrars warn by email, but those emails go to old inboxes more often than anyone admits.</p></div>
+  <div class="feature"><h3>Up right now?</h3><p>The check also confirms the site answers over HTTPS and how fast it responded, so you know the expiry dates belong to a living site.</p></div>
+</section>
+
+<section class="hero">
+  <h2 class="section">Don't want to check by hand?</h2>
+  <p>ExpiryElf re-checks your sites continuously and emails you 30, 14, 7 and 1 day before anything expires — plus the moment a site goes down. Free for 3 monitors, no card.</p>
+  <p><a class="cta" href="index.html#start">Get expiry alerts free</a></p>
+</section>
+
+<footer>
+  <span>© 2026 ExpiryElf. Checks run against public sites only; results are not stored against you.</span>
+  <span><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></span>
+</footer>
+<script src="check.js"></script>
+</body>
+</html>

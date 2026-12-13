@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExpiryElf — Uptime, SSL &amp; domain expiry monitoring for indie devs</title>
+<meta name="description" content="Get emailed before your site goes down, your SSL certificate expires, or your domain lapses. Free for 3 monitors, $5/month for 50. No dashboard to babysit.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="/">Expiry<span>Elf</span></a>
+  <nav><a href="check.html">Free expiry checker</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#start">Start free</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Your site, SSL cert and domain — watched quietly, alerted loudly.</h1>
+  <p>ExpiryElf checks your websites every few minutes and emails you when one goes down, when its SSL certificate is about to expire, and when the domain registration is running out. Built for indie devs who would rather ship than babysit a dashboard.</p>
+
+  <form class="signup" id="start">
+    <strong>Start monitoring — free, no card</strong>
+    <label for="email">Email for alerts</label>
+    <input type="email" id="email" required placeholder="you@example.com" autocomplete="email">
+    <label for="url">Website URL</label>
+    <input type="text" id="url" required placeholder="https://your-site.com">
+    <label class="check"><input type="checkbox" id="owns" required>
+      <span>I own this site or am authorized to monitor it, and I agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</span></label>
+    <button type="submit">Monitor my site</button>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+</section>
+
+<h2 class="section" id="features">What we watch</h2>
+<p class="sub">Three boring failure modes cause most small-site outages. We cover all three.</p>
+<section class="features">
+  <div class="feature"><h3>Uptime checks</h3><p>Regular HTTP(S) checks on Free, more frequent checks on Pro. Failures are confirmed with consecutive checks before we alert, so one network blip never wakes you up.</p></div>
+  <div class="feature"><h3>SSL expiry warnings</h3><p>We read the certificate your server actually presents and warn you 30, 14, 7 and 1 day before it expires — including when auto-renewal quietly stopped working.</p></div>
+  <div class="feature"><h3>Domain expiry warnings</h3><p>Daily RDAP lookups against the registry, with the same 30/14/7/1-day warnings, so a lapsed domain never takes your site and email down with it.</p></div>
+  <div class="feature"><h3>No alert spam</h3><p>One email when it goes down, one when it recovers, one per expiry threshold. That is the whole notification policy.</p></div>
+</section>
+
+<h2 class="section" id="pricing">Simple pricing</h2>
+<p class="sub">Free forever for side projects. One flat price when you outgrow it.</p>
+<section class="pricing">
+  <div class="plan">
+    <h3>Free</h3>
+    <div class="price">$0<small> / month</small></div>
+    <ul>
+      <li>3 monitors</li>
+      <li>Regular uptime checks</li>
+      <li>SSL + domain expiry warnings</li>
+      <li>Email alerts</li>
+    </ul>
+  </div>
+  <div class="plan pro">
+    <h3>Pro</h3>
+    <div class="price">$5<small> / month</small></div>
+    <ul>
+      <li>50 monitors</li>
+      <li>Checks every minute</li>
+      <li>SSL + domain expiry warnings</li>
+      <li>Email alerts</li>
+      <li>Cancel anytime</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 ExpiryElf. Monitoring only for sites you own or are authorized to monitor.</span>
+  <span><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

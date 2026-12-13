@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — ExpiryElf</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="/">Expiry<span>Elf</span></a>
+<nav><a href="index.html#pricing">Pricing</a><a href="privacy.html">Privacy</a></nav></header>
+<main class="legal">
+<h1>Terms of Service</h1>
+<p><em>Draft for MVP launch — have a qualified lawyer review before charging money. Last updated: 2026-12-13.</em></p>
+
+<h2>1. The service</h2>
+<p>ExpiryElf periodically sends HTTP(S) requests to URLs you register, reads the TLS certificate those servers present, looks up domain registration expiry via public RDAP services, and emails you alerts about downtime and upcoming expiries. Check intervals depend on your plan (Free: 3 monitors; Pro: 50 monitors, US$5/month).</p>
+
+<h2>2. Authorized use only</h2>
+<p><strong>You may only register URLs for sites you own or are authorized to monitor.</strong> By adding a URL you represent that you have that authority. You must not use ExpiryElf to probe, scan, load-test, or otherwise burden third-party systems, to monitor sites for competitive surveillance, or for any unlawful purpose. We may suspend or delete monitors and accounts that violate this section, with or without notice, and we may rate-limit or block targets that appear abusive.</p>
+
+<h2>3. Accounts and alerts</h2>
+<p>You are responsible for providing a valid email address and for keeping it able to receive alerts. Alert emails are operational messages, not marketing. We confirm failures with consecutive checks before alerting, but monitoring is inherently best-effort: checks run from a limited number of locations, and we do not guarantee detection of every outage, alert delivery, or the accuracy of third-party registry (RDAP) data.</p>
+
+<h2>4. Fees and payment</h2>
+<p>Paid plans are billed through our payment provider acting as merchant of record, which handles payment processing and applicable sales taxes/VAT. Fees are charged in advance and are non-refundable except where required by law or expressly stated at checkout. You may cancel at any time; cancellation stops future renewals and your plan remains active until the end of the paid period.</p>
+
+<h2>5. Acceptable limits</h2>
+<p>We may impose technical limits (monitor counts, check frequency, URL restrictions such as public addresses and standard ports only) to protect the service and third parties. Attempts to circumvent these limits, including registering internal or non-public addresses, are prohibited.</p>
+
+<h2>6. Availability and liability</h2>
+<p>The service is provided “as is” without warranties of any kind. To the maximum extent permitted by law, our aggregate liability is limited to the fees you paid us in the 12 months before the claim. We are not liable for losses caused by downtime of your sites, expired certificates or domains, missed or delayed alerts, or actions of third-party registries and networks.</p>
+
+<h2>7. Termination and data deletion</h2>
+<p>You may delete your account and all associated data at any time (see the Privacy Policy). We may terminate accounts that violate these Terms. On termination we delete your monitors and check history as described in the Privacy Policy.</p>
+
+<h2>8. Changes</h2>
+<p>We may update these Terms; material changes will be announced by email or on this page before they take effect. Continued use after the effective date constitutes acceptance.</p>
+
+<h2>9. Contact &amp; abuse reports</h2>
+<p>For support, privacy/data requests, or to report abuse of this service
+(for example, a monitor targeting a site the registrant does not own),
+use the contact form below or email
+<a href="mailto:support@REPLACE-WITH-YOUR-DOMAIN">support@REPLACE-WITH-YOUR-DOMAIN</a>.
+<!-- PLACEHOLDER: replace with a real monitored mailbox on the product
+     domain before public launch. Options: SES inbound on the domain
+     forwarding to the operator, or a form endpoint (POST /api/contact)
+     storing to DynamoDB + SES notification. Do NOT publish a personal
+     email address here. -->
+We aim to respond within 5 business days; abuse reports are prioritised
+and abusive monitors are removed.</p>
+<form class="signup" data-placeholder="contact" onsubmit="return false">
+  <label for="c-email">Your email</label>
+  <input type="email" id="c-email" placeholder="you@example.com" disabled>
+  <label for="c-msg">Message</label>
+  <input type="text" id="c-msg" placeholder="How can we help?" disabled>
+  <button type="submit" disabled>Contact form coming soon — please email us</button>
+</form>
+</main>
+<footer><span>© 2026 ExpiryElf</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a></span></footer>
+</body>
+</html>
